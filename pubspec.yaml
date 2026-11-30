@@ -39,7 +39,7 @@ dependencies:
   cupertino_icons: ^1.0.8
   
   # State Management
-  flutter_bloc: ^9.1.1
+  flutter_bloc: ^9.1.2
   equatable: ^2.0.8
   
   # Local Storage (sqflite for identity + recents; sqflite is Flutter-team
